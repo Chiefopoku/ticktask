@@ -82,7 +82,7 @@ const AboutPage = () => (
             </a>
             <a
               className="btn btn-ghost btn-sm"
-              href="https://chiefopoku.github.io/portfolio/"
+              href="https://eopokuadjei.com/"
               target="_blank"
               rel="noopener noreferrer"
             >

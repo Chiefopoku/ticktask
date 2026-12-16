@@ -28,7 +28,7 @@ const Footer = () => (
             </a>
           </li>
           <li>
-            <a href="https://chiefopoku.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+            <a href="https://eopokuadjei.com/" target="_blank" rel="noopener noreferrer">
               Developer
             </a>
           </li>

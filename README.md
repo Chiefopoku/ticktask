@@ -106,4 +106,4 @@ service cloud.firestore {
 
 ## Author
 
-Built by [Emmanuel Opoku-Adjei](https://chiefopoku.github.io/portfolio/). MIT licence.
+Built by [Emmanuel Opoku-Adjei](https://eopokuadjei.com/). MIT licence.
